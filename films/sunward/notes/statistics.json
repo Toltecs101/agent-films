@@ -1,0 +1,13 @@
+{
+  "frames": 2880,
+  "join_MAE": 2.689154092363969,
+  "adjacent_MAE_216_median": 8.634470736168268,
+  "largest_change_at_216": 2658,
+  "max_luma_change": 0.02416680679953731,
+  "max_luma_frame": 2666,
+  "opening_bins": 4,
+  "all_bins": 3,
+  "opening_value": 0.536836,
+  "all_value": 0.325979,
+  "outliers": []
+}

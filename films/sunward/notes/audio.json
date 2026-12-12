@@ -1,0 +1,25 @@
+{
+  "duration": 48,
+  "sample_rate": 48000,
+  "samples": 2304000,
+  "channels": 2,
+  "integrated_lufs": -14.1,
+  "true_peak_dbtp": -1.8,
+  "loudness_range_lu": 5.3,
+  "mono_change_db": -0.642,
+  "correlation": 0.7262,
+  "seam_max_delta": 0.007075615227222443,
+  "p99_absolute_delta": 0.038025762885808945,
+  "max_dc_offset": 6.166067652283817e-08,
+  "octave_dbfs": {
+    "63": -24.4,
+    "125": -25.1,
+    "250": -21.8,
+    "500": -20.9,
+    "1000": -26.6,
+    "2000": -35.9,
+    "4000": -41.6,
+    "8000": -43.9,
+    "16000": -60.0
+  }
+}
